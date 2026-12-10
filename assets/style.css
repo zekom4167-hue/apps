@@ -191,3 +191,10 @@ section.blk h2{font-size:24px; margin:0 0 14px}
   *{animation:none!important; transition:none!important; scroll-behavior:auto!important}
   .card{opacity:1; transform:none}
 }
+
+.faq{display:grid;gap:10px}
+.faq details{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:rgba(255,255,255,.025)}
+.faq summary{cursor:pointer;font-weight:700;font-size:14.5px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq p{margin:8px 0 0;color:var(--dim);font-size:13.5px;line-height:1.75}
+.faq p a{color:var(--gold)}
