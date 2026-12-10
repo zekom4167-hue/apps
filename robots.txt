@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zekom4167-hue.github.io/apps/sitemap.xml
